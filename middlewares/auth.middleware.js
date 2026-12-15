@@ -10,7 +10,7 @@ const authorize = async (req, res, next) => {
       token = req.headers.authorization.split(" ")[1];
     }
 
-    if (!token) return res.status(401).json({ message: "Unauthorized, No token provided."});
+    if (!token) return res.status(400).json({ message: "Unauthorized, No token provided."});
 
     const decodedToken = jwt.verify(token, JWT_SECRET);
 
