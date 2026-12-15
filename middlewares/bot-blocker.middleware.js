@@ -8,7 +8,7 @@ const blockBots = (req, res, next) => {
   if(!userAgent || blockedBots.some(bot => userAgent.toLowerCase().includes(bot))) {
     return res.status(403).json({
       success: false,
-      message: "Access denied. Bots are not allowed."
+      message: "Access denieddenieddenied. Bots are not allowed."
     });
   }
   next();
